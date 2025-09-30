@@ -1,7 +1,7 @@
 Algoritmo "idade"
 //  Disciplina : Lógica de Programação
 // Professor   : Jailson Costa dos Santos
-// Descrição   : Cálculo da área do trapézio
+// Descrição   : Solicitar anos, meses e dias e exibir a qtd de dias vividos
 // Autor(a)    : Laura Scorsafava
 // Data atual  : 29/08/2025
 Var

@@ -20,7 +20,7 @@ escreval ("Digite a altura do triângulo")
 leia (altura)
 
 area <- base * altura / 2
-escreval ("A área do triângulo é:", area)
+escreval ("A área do triângulo é:", area, "cm²")
 
 
 
